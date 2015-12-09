@@ -1,0 +1,2 @@
+Welcome to the dmrs wiki!
+We are facing new challenges from districts over the earth.These things come from outward of our lives,but not from inward of our mind.Therefore there exist each answer on each challenge.Democracy is superior to monarch or socialism,through that society has developped and ripen to this welfare day of democratic nations over the world.Faithfulness and Discerned submit is the key to the prosperity and the perfect society.God gave us right of choice to choose a prudant things but regretable things.We need daily prayer to obtain wisdom from God. 
